@@ -1,16 +1,56 @@
-## Hi there 👋
+# Salut 👋
 
-<!--
-**ismail-khalil1/ismail-khalil1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Je suis étudiant en BUT Informatique et passionné par les nouvelles technologies.
 
-Here are some ideas to get you started:
+J'aime comprendre comment les systèmes fonctionnent, concevoir des outils utiles et transformer des idées en projets concrets.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Mes principaux centres d'intérêt sont :
+- 🤖 Intelligence artificielle
+- 🔐 Cybersécurité
+- ⚡ Automatisation
+- 🖥️ Informatique et nouvelles technologies
+
+---
+
+## 🚀 En ce moment
+
+- 📚 Préparation de mon entrée en BUT Informatique
+- 💻 Développement de projets personnels
+- 📖 Approfondissement de mes connaissances en IA et cybersécurité
+- 🎯 Construction d'un portfolio GitHub solide
+
+---
+
+## 🛠️ Technologies
+
+### Langages
+
+- HTML
+- CSS
+- JavaScript
+- Python
+- SQL
+- Bash
+
+### Outils
+
+- Git
+- GitHub
+- Linux
+- Windows
+
+---
+
+## 📂 Projets
+
+Je publie ici mes projets personnels, mes expérimentations et les projets que je développe au cours de mes études.
+
+Mon objectif est de construire des projets utiles, bien conçus et documentés.
+
+---
+
+## 📫 Contact
+
+LinkedIn *(à venir)*
+
+Email *(à venir)*
