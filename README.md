@@ -1,56 +1,37 @@
 # Salut 👋
 
-Je suis étudiant en BUT Informatique et passionné par les nouvelles technologies.
+Je m'appelle **Ismail Khalil** et je suis étudiant en **BUT Informatique**.
 
-J'aime comprendre comment les systèmes fonctionnent, concevoir des outils utiles et transformer des idées en projets concrets.
+Passionné par l'informatique, j'aime concevoir des projets qui répondent à des problèmes concrets et explorer de nouveaux domaines techniques. Mon objectif est de développer des compétences solides en ingénierie logicielle tout en approfondissant mes connaissances en intelligence artificielle et en cybersécurité.
 
-Mes principaux centres d'intérêt sont :
-- 🤖 Intelligence artificielle
-- 🔐 Cybersécurité
-- ⚡ Automatisation
-- 🖥️ Informatique et nouvelles technologies
+## 🚀 Centres d'intérêt
 
----
+* 🤖 Intelligence artificielle
+* 🔐 Cybersécurité
+* ⚡ Automatisation
+* 💻 Développement logiciel
+* 🖥️ Systèmes & Homelab
 
-## 🚀 En ce moment
+## 📚 Actuellement
 
-- 📚 Préparation de mon entrée en BUT Informatique
-- 💻 Développement de projets personnels
-- 📖 Approfondissement de mes connaissances en IA et cybersécurité
-- 🎯 Construction d'un portfolio GitHub solide
-
----
+* 🎓 Entrée en BUT Informatique
+* 💻 Développement de projets personnels
+* 📖 Apprentissage continu en IA et cybersécurité
+* 🚀 Construction d'un portfolio GitHub
 
 ## 🛠️ Technologies
 
-### Langages
-
-- HTML
-- CSS
-- JavaScript
-- Python
-- SQL
-- Bash
-
-### Outils
-
-- Git
-- GitHub
-- Linux
-- Windows
-
----
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,bash,mysql,git,github,linux,vscode" />
+</p>
 
 ## 📂 Projets
 
-Je publie ici mes projets personnels, mes expérimentations et les projets que je développe au cours de mes études.
+Vous trouverez ici les projets que je développe tout au long de mon parcours.
 
-Mon objectif est de construire des projets utiles, bien conçus et documentés.
-
----
+Mon objectif est de construire des logiciels utiles, bien documentés et conçus avec une attention particulière portée à la qualité du code et à l'expérience utilisateur.
 
 ## 📫 Contact
 
-LinkedIn *(à venir)*
-
-Email *(à venir)*
+* LinkedIn *(à venir)*
+* Email *(à venir)*
