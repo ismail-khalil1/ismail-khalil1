@@ -2,22 +2,24 @@
 
 Je m'appelle **Ismail Khalil** et je suis étudiant en **BUT Informatique**.
 
-Passionné par l'informatique, j'aime concevoir des projets qui répondent à des problèmes concrets et explorer de nouveaux domaines techniques. Mon objectif est de développer des compétences solides en ingénierie logicielle tout en approfondissant mes connaissances en intelligence artificielle et en cybersécurité.
+Passionné par l'informatique et les nouvelles technologies, j'aime comprendre le fonctionnement des systèmes, résoudre des problèmes concrets et transformer des idées en projets utiles.
+
+Je m'intéresse particulièrement à l'**intelligence artificielle**, la **cybersécurité** et l'**automatisation**, avec l'objectif de développer progressivement des compétences solides en ingénierie informatique.
 
 ## 🚀 Centres d'intérêt
 
 * 🤖 Intelligence artificielle
 * 🔐 Cybersécurité
-* ⚡ Automatisation
+* ⚡ Automatisation & outils intelligents
 * 💻 Développement logiciel
-* 🖥️ Systèmes & Homelab
+* 🖥️ Systèmes, Linux & Homelab
 
 ## 📚 Actuellement
 
-* 🎓 Entrée en BUT Informatique
+* 🎓 Étudiant en BUT Informatique
 * 💻 Développement de projets personnels
-* 📖 Apprentissage continu en IA et cybersécurité
-* 🚀 Construction d'un portfolio GitHub
+* 📖 Approfondissement de mes connaissances en IA et cybersécurité
+* 🚀 Construction d'un portfolio technique à travers mes projets
 
 ## 🛠️ Technologies
 
@@ -27,11 +29,20 @@ Passionné par l'informatique, j'aime concevoir des projets qui répondent à de
 
 ## 📂 Projets
 
-Vous trouverez ici les projets que je développe tout au long de mon parcours.
+Vous trouverez ici les projets que je développe au cours de mon parcours.
 
-Mon objectif est de construire des logiciels utiles, bien documentés et conçus avec une attention particulière portée à la qualité du code et à l'expérience utilisateur.
+Mon objectif est de créer des projets utiles, bien documentés et conçus avec une attention particulière portée à la qualité du code, l'architecture et l'expérience utilisateur.
 
 ## 📫 Contact
 
-* LinkedIn *(à venir)*
-* Email *(à venir)*
+<p align="left">
+  <a href="https://ismailkhalil.fr">
+    <img src="https://img.shields.io/badge/Portfolio-ismailkhalil.fr-blue?style=for-the-badge&logo=googlechrome" />
+  </a>
+  <a href="https://www.linkedin.com/in/i-khalil1">
+    <img src="https://img.shields.io/badge/LinkedIn-Ismail%20Khalil-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:contact@ismailkhalil.fr">
+    <img src="https://img.shields.io/badge/Email-contact%40ismailkhalil.fr-red?style=for-the-badge&logo=maildotru" />
+  </a>
+</p>
